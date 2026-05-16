@@ -1,0 +1,374 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f5f5f7;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+.navbar{
+    height: 40px;
+    background-color: #f5f5f7;
+    color: #737373;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px 150px;
+}
+.nav-logo{
+    /* width: 20%; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.img{
+    height: 17.5px;
+    width: 14.5px;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/732px-Apple_logo_black.svg.png);
+    background-size: cover;
+}
+.nav-options{
+    /* width: 70%; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+}
+.nav-options:hover{
+    color: rgb(37, 37, 37);
+    font-weight: 400;
+}
+.nav-icons{
+    /* width: 10%; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav-icons:hover{
+    color: rgb(37, 37, 37);
+    font-weight: 400;
+}
+.nav-line{
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    word-spacing: 1.5px;
+}
+
+
+.main-text{
+    height: 300px;
+    display: flex;
+}
+.main-text-bold{
+    height: 100%;
+    width: 60%;
+    font-size: 23px;
+    padding-top: 100px;
+    padding-left: 120px;
+    color: #737373;
+}
+.main-text-links{
+    height: 100%;
+    width: 40%;
+    padding-left: 170px;
+    padding-top: 85px;
+    /* display: flex; */
+    /* justify-content: center;
+    align-items: center; */
+}
+.main-text-links-man{
+    height: 50px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.manlogo{
+    width: 20%;
+    font-size: 19px;
+    padding-left: 12px;
+}
+.mantext{
+    width: 80%;
+    font-size: 13px;
+}
+.mantext p{
+    font-weight: 500;
+}
+.main-text-links-logo{
+    height: 50px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.storelogo{
+    width: 20%;
+    font-size: 14px;
+    padding-left: 12px;
+}
+.storetext{
+    width: 80%;
+    font-size: 13px;
+}
+.storetext p{
+    font-weight: 500;
+}
+
+.main-img{
+    height: 180px;
+    /* background-color: pink; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 120px;
+    padding-right: 60px;
+}
+
+
+.big-box{
+    height: 105px; 
+    width: 120px;
+}
+.pic-box{
+    height: 78px; 
+    width: 120px;
+}
+.text-box{
+    height: 27px;
+    width: 120px;
+    display: flex;
+    align-items: flex-end;
+   justify-content: center;
+   font-size: 14px;
+   font-weight: 550;
+}
+.mac-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-mac-nav-202503?wid=400&hei=260&fmt=png-alpha&.v=M1Q3OGxnb1lBaHhqNjZ2OVRXZmx4VEpBUDFBeEhMZS9GUnNSYXdEd0hscisrUlZaSVRoWVYzU0Qra0FoTmUwNng2bitObzZwQzk4cEorV1dZdzhIazVVcFlOTkdoMWg4ZkdDS1ovMUlzcW8);
+    background-size: cover;
+}
+.iPhone-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-iphone-nav-202502?wid=400&hei=260&fmt=png-alpha&.v=dW5XbHI1eDVpd01qWUU4bFRtWGZXOG9vbGw5MnhRZ3BpYVMwQTIvb2xsaDVoZlhhY1p4QWdsTjFNaGRHM3FYWW15d1FhSDJ0bkR0ZGZtUjZJNmFveFVockp1czQ4Q0pvWUU1bC9ERnl2dFE);
+    background-size: cover;
+}
+.iPods-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-ipad-nav-202405?wid=400&hei=260&fmt=png-alpha&.v=dW5XbHI1eDVpd01qWUU4bFRtWGZXNGFLQTJVNnlNQmQrVmRBYnZYei9jckUzelNmMnRxajE0NHhmMWtLazl6eG53M0FRZHBXNTh1U1lFVEtSR2YzTm5qbE56RWRpRFNIRXZvbkd2S0l5dTg);
+    background-size: cover;
+}
+.Apple_Watch-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-watch-nav-202409?wid=400&hei=260&fmt=png-alpha&.v=S0tSVzBtSkRkSFFhMm1zS1NmeWtkNDJNVmlnVytwalkvOTJ2M1BKWUREdkh5NTJ6cGtEemJOblBHR043ZjFkZzAzOVFHb3N0MkVmS01ZcFh0d1Y4R2oxdUo4aWtyK05IRkZuWjBWbW5HM00);
+    background-size: cover;
+}
+.AirPods-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-airpods-nav-202409?wid=400&hei=260&fmt=png-alpha&.v=Q0Z1bWFqMUpRRnp3T0Y0VWJpdk1yNlJ5eGFhR1FVd2NNNDB0VWRUSzVCUFd1aTN5QlRYNG5PRjJxc2d1RklXbVM0TjRWdzF2UjRGVEY0c3dBQVZ6VFI0R1M4eFpKRTFIclV0ZHRqakVRd1k);
+    background-size: cover;
+}
+.AirTag-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-airtags-nav-202108?wid=400&hei=260&fmt=png-alpha&.v=Q0Z1bWFqMUpRRnp3T0Y0VWJpdk1ydzduWDk4YUM5R1JVL2gwcEZnWWNaRFd1aTN5QlRYNG5PRjJxc2d1RklXbVM0TjRWdzF2UjRGVEY0c3dBQVZ6VFpQclc0OVE3cmhmS3FBaXd6cG8yYzg);
+    background-size: cover;
+}
+.Apple_TV-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-appletv-nav-202210?wid=400&hei=260&fmt=png-alpha&.v=T0wvM1N3YUcxQ09qK0VNRkl1RU1BZFM5WnN0RmVZRmVXQ0FCUWJjbnJDald1aTN5QlRYNG5PRjJxc2d1RklXbVM0TjRWdzF2UjRGVEY0c3dBQVZ6VFZ3YmJrVi9SakQxWUcrYWQwVXc5VTA);
+    background-size: cover;
+}
+.HomePod-pic{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-13-homepod-nav-202301?wid=400&hei=260&fmt=png-alpha&.v=WVcvamRucHVMMWs5SXZ3bVJ3Q2hpZGR0czFXNWdCUW14eTN2U29pLzNMcld1aTN5QlRYNG5PRjJxc2d1RklXbVM0TjRWdzF2UjRGVEY0c3dBQVZ6VFJmbWU0TjJLamxsdTltNkZVZ1RhbDA);
+    background-size: cover;
+}
+
+
+
+
+.text{
+    padding-left: 120px;
+    height: 80px;
+    color: #737373;
+    display: flex;
+    align-items: flex-end;
+}
+
+.devices{
+    height: 550px;
+    padding-left: 120px;
+    padding-right: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.context{
+    height: 450px;
+    width: 32%;
+    background-color: beige;
+    border-radius: 10px;
+    box-shadow: 1px 1px 5px rgb(62, 62, 62);
+}
+.context:hover{
+    box-shadow: 2px 2px 10px black;
+} 
+.device1{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-40-macbook-air-202503?wid=800&hei=1000&fmt=p-jpg&qlt=95&.v=MjhMcWJ2MGZwbXEwdnBkcUN6ZnhyOWVOMytmanI1M0ZTQWR1RjlDMWJpNXFTRjNxbmh1UnU2R29ibGdpZUFXc0prY3crUWRsN1dqVjRnMHR5S1hVbk15N0N0R0lhUGhlMG1Tdmc3RjZVQ09NTUhYNlZ6OGxKNWpBMHlTSTlldko);
+    background-size: cover;
+}
+.device2{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-40-iphone-16-pro-202409?wid=800&hei=1000&fmt=jpeg&qlt=90&.v=UzBXQnlhUWdraTNvNU1Kb3pEQlpXUHpnd0VsRWFiaWRaRHRaUXBvNTNkalNab1lJcUZwSFVRK1htYlNmZUtPTG54cStVNU5BQmhzbkxYRGxDWUc3R1lXVzNzT2dSajRTd2tFaEdoYUp2VnY1WVJVT21DTzBZRFlBTTZySFFMbHY);
+    background-size: cover;
+}
+.device3{
+    background-image: url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-40-ipad-air-202503?wid=800&hei=1000&fmt=p-jpg&qlt=95&.v=UzBXQnlhUWdraTNvNU1Kb3pEQlpXRFJ0OFRiWngrNGllYTMvQ1dlWDBQZjZXYXJlRUd1cTBYTnRnbTNlazIvMzRHeXB5TnVsU3R6Qjd0Y2JzbURyWEdJV2RaUklyUnViT0c4OGJXRWhUTnArYWpGdS9XeFgvbS9ITnNYOEhYaG4);
+    background-size: cover;
+}
+
+
+.text-content{
+    height: 100px;
+    margin: 45px 30px 30px 30px;
+}
+.text-content h1{
+    font-weight: 500;
+    font-size: 30px;
+}
+.text-content p{
+    padding-top: 10px;
+}
+
+
+.quick-links{
+    height: 180px;
+    padding-left: 120px;
+    padding-top: 30px;
+}
+.quick-links-btn{
+    padding-top: 25px;
+    font-size: 15px;
+}
+.btn{
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-right: 10px;
+    padding: 0px 15px;
+    font-size: 13px;
+}
+.btn a{
+    text-decoration: none;
+    color: black;
+}
+.btn:hover{
+    background-color: #181717;
+    color: white;
+    text-decoration: underline;
+}
+
+.terms{
+    padding-left: 160px;
+    padding-right: 160px;
+}
+.termsandcondn{
+    height: 845px;
+    font-size: 12px;
+    color: #737373;
+    word-spacing: 0.7px;
+    letter-spacing: 0.3px;
+    font-weight: 380;
+}
+.termsandcondn p a{
+    color: rgb(74, 73, 73);
+    text-decoration: underline;
+}
+
+.foot-nav{
+    height: 480px;
+    margin-top: 160px;
+}
+.foot-nav-line{
+    height: 25px;
+    padding-left: 160px;
+    display: flex;
+    align-items: center;
+}
+.foot-nav-logo{
+    height: 14px;
+    width: 11.3px;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/732px-Apple_logo_black.svg.png);
+    background-size: cover;
+    padding-bottom: 7px;
+}
+.foot-nav-line p {
+    padding-top: 2px;
+    font-size: 12.5px;
+    color: #737373;
+    word-spacing: 0.7px;
+    letter-spacing: 0.3px;
+    font-weight: 380;
+}
+
+.foot-panel2{
+    height: 370px;
+    padding-left: 120px;
+    padding-right: 160px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.foot-panel2 ul a:hover{
+    text-decoration: underline;
+}
+.foot-panel2 ul p{
+    font-weight: 450;
+    font-size: 12.5px;
+    padding-bottom: 5px;
+    color: black
+}
+.foot-panel2 ul{
+    margin-top: 20px;
+}
+.foot-panel2 ul a {
+    display: block;
+    font-size: 12px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #737373;
+}
+.foot-last-text p{
+    font-size: 12px;
+    color: #737373;
+    padding-left: 160px;
+}
+.foot-last-text p a{
+    text-decoration: underline;
+    color: rgb(24, 92, 228);
+}
+.hr{
+    padding-left: 160px;
+    padding-right: 160px;
+}
+.foot-copyright{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #737373;
+    padding-left: 160px;
+    padding-right: 160px;
+    flex-wrap: wrap;
+}
+.copyright2{
+    padding-right: 300px;
+}
+.copyright2 a{
+    color: #414141;
+}
+.copyright3 a{
+    color: #414141;
+}
